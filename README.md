@@ -4,6 +4,13 @@ Revenue-first web analytics for your own websites, inspired by DataFast. It show
 tweet, article, Google page or AI assistant), what they did, and **which source made you money**. It runs on
 Cloudflare's free plan.
 
+Built by [Surendra Pandar](https://x.com/surendra_pandar). Say hi, share what you build with it, or follow along as it grows:
+
+<p>
+  <a href="https://x.com/surendra_pandar"><img src="https://img.shields.io/badge/Follow-%40surendra__pandar-000000?style=flat&logo=x&logoColor=white" alt="Follow @surendra_pandar on X"></a>
+  <a href="https://www.linkedin.com/in/surendra-pandar/"><img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
+</p>
+
 ![Dashboard](docs/dashboard.png)
 
 ## Sponsors
@@ -292,6 +299,17 @@ curl -X POST https://YOUR-HOST/api/v1/payments -H "Authorization: Bearer ml_..."
   -d '{"transaction_id":"txn_1","amount":29.99,"currency":"USD","visitor_id":"<ml_vid cookie>","email":"jane@acme.com"}'
 ```
 
+### Payment notifications
+
+Get a push notification on your phone or computer when someone pays, with who paid and where they came from
+("💰 +$29.00 · ShipKit — Jane · via X (launch)"). In site Settings → **Notifications**, click **Turn on for this
+device**. On iPhone and iPad, first add Minilytics to the Home Screen (Share → Add to Home Screen, iOS 16.4+) and turn
+it on from the installed app.
+
+Each device chooses new payments, renewals and/or refunds, and can mute single sites. Standard Web Push, with nothing
+to configure: the instance creates its own keys on first use, and messages are end-to-end encrypted, so the push
+service (Apple, Google, Mozilla) can't read them. Set `SUPPORT_EMAIL` to give push services a contact for your instance.
+
 ## Import from DataFast or Plausible
 
 You can import historical analytics and revenue attribution into Minilytics from DataFast or Plausible export archives (`.zip`) or individual report `.csv` files.
@@ -373,6 +391,8 @@ See the [bot analytics guide](docs/bot-analytics.md) for live server-side tracki
 ## Contributing
 
 Issues and pull requests are welcome. Before opening a PR, run `npm run typecheck && npm test`.
+
+Questions, ideas or feedback? Reach me on [X (@surendra_pandar)](https://x.com/surendra_pandar) or [LinkedIn](https://www.linkedin.com/in/surendra-pandar/).
 
 ## License
 
